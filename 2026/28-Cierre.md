@@ -10,7 +10,7 @@ Fecha: 26/11/2026
 * Enunciado [Parcial A](https://docs.google.com/document/d/1LqGio81nnsvBq2pztWb8J76WRVAWMd2xX2bZGieTl9A/edit?usp=sharing)
 * [Posible resolución parcial A](https://github.com/pdepjm/2026-o-parcial-hello-kitty-network/)
 * Enunciado [Parcial B](https://docs.google.com/document/d/1moNq6mEP5MwC3qnYaBacId1T4NwDsKLn2D-v_aT_lDI/edit?usp=sharing)
-* [Posible resolución parcial B](https://github.com/pdepjm/2026-o-parcial-gta-vi/blob/main/example.wlk)
+* [Posible resolución parcial B](https://github.com/pdepjm/2026-o-parcial-gta-vi/blob/main/example.wlk) (proximamente...)
 
 ### Fechas importantes
 
